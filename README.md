@@ -2,10 +2,6 @@
 
 Rede social inspirada em Twitter/X, construída com Next.js App Router, focada em posts de texto e interações sociais modernas.
 
-## URL em produção
-
-- [https://rettiwt-space.vercel.app](https://rettiwt-space.vercel.app)
-
 ## Stack
 
 - Next.js 16 (App Router) + React 19 + TypeScript
